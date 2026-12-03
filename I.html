@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Horizon Fest 2026 - College Event Registration</title>
+  </head>
+  <body>
+    <header id="home">
+      <h1>Horizon Fest 2026</h1>
+      <p>
+        Welcome to our annual inter-college cultural, technical, and sports fest
+        bringing together students across campus.
+      </p>
+      <img
+        src="image.png"
+        alt="Students gathered at the college festival main stage" />
+    </header>
+
+    <nav aria-label="Primary Navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Event</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#registration">Registration</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section id="about">
+        <h2>About Event</h2>
+        <p>
+          Horizon Fest is a two-day campus celebration featuring coding
+          challenges, debates, music performances, and indoor tournaments open
+          to undergraduate and postgraduate students.
+        </p>
+        <h3>Program Activities</h3>
+        <ul>
+          <li>24-Hour Hackathon</li>
+          <li>Inter-College Debate</li>
+          <li>Battle of Bands</li>
+          <li>Quiz & Case Study Competition</li>
+          <li>Badminton & Table Tennis Showcase</li>
+        </ul>
+      </section>
+
+      <section id="schedule">
+        <h2>Event Schedule</h2>
+        <table border="1" cellpadding="8" cellspacing="0">
+          <thead>
+            <tr>
+              <th>Event Name</th>
+              <th>Date</th>
+              <th>Time</th>
+              <th>Venue</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>24-Hour Hackathon</td>
+              <td>15 Dec 2026</td>
+              <td>09:00 AM</td>
+              <td>Computer Centre Lab 1</td>
+            </tr>
+            <tr>
+              <td>Inter-College Debate</td>
+              <td>15 Dec 2026</td>
+              <td>02:00 PM</td>
+              <td>Seminar Hall B</td>
+            </tr>
+            <tr>
+              <td>Quiz & Case Study Competition</td>
+              <td>16 Dec 2026</td>
+              <td>10:30 AM</td>
+              <td>Main Auditorium</td>
+            </tr>
+            <tr>
+              <td>Battle of Bands</td>
+              <td>16 Dec 2026</td>
+              <td>05:00 PM</td>
+              <td>Open Air Amphitheatre</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="registration">
+        <h2>Registration Form</h2>
+        <form action="#" method="post">
+          <div>
+            <label for="full-name">Full Name:</label><br />
+            <input type="text" id="full-name" name="full_name" required />
+          </div>
+          <br />
+
+          <div>
+            <label for="email">Email:</label><br />
+            <input type="email" id="email" name="email" required />
+          </div>
+          <br />
+
+          <div>
+            <label for="phone">Phone Number:</label><br />
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              pattern="[0-9]{10}"
+              placeholder="10-digit mobile number"
+              required />
+          </div>
+          <br />
+
+          <fieldset>
+            <legend>Gender:</legend>
+            <input type="radio" id="gender-male" name="gender" value="Male" />
+            <label for="gender-male">Male</label>
+
+            <input
+              type="radio"
+              id="gender-female"
+              name="gender"
+              value="Female" />
+            <label for="gender-female">Female</label>
+
+            <input type="radio" id="gender-other" name="gender" value="Other" />
+            <label for="gender-other">Other</label>
+          </fieldset>
+          <br />
+
+          <div>
+            <label for="course">Course/Department:</label><br />
+            <input
+              type="text"
+              id="course"
+              name="course_department"
+              placeholder="e.g., B.Tech CSE, B.Com (Hons)"
+              required />
+          </div>
+          <br />
+
+          <div>
+            <label for="event-select">Event Selection:</label><br />
+            <select id="event-select" name="event" required>
+              <option value="">-- Choose an event --</option>
+              <option value="hackathon">24-Hour Hackathon</option>
+              <option value="debate">Inter-College Debate</option>
+              <option value="quiz">Quiz & Case Study Competition</option>
+              <option value="bands">Battle of Bands</option>
+              <option value="sports">Badminton & Table Tennis Showcase</option>
+            </select>
+          </div>
+          <br />
+
+          <div>
+            <label for="comments">Message/Comments:</label><br />
+            <textarea
+              id="comments"
+              name="comments"
+              rows="4"
+              cols="40"
+              placeholder="Any team details or queries"></textarea>
+          </div>
+          <br />
+
+          <div>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Horizon Fest Student Committee. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
